@@ -1,0 +1,15 @@
+Raw F1 CSVs 
+        ↓
+   [S3 Loader] → Bronze Layer (raw, partitioned by year)
+        ↓
+[Databricks PySpark ] → Schema enforcement + cleaning
+        ↓
+   Silver Layer (cleaned, validated Delta tables)
+        ↓
+[Databricks PySpark ] → Aggregations (standings, stats)
+        ↓
+   Gold Layer (business-ready Delta tables)
+        ↓
+[AWS Glue Job] → orchestrates + schedules the above
+        ↓
+   Tableau → connects to Gold layer for dashboards
