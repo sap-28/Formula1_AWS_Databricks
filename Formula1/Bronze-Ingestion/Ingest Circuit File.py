@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "2"
+# ///
 # MAGIC %md
 # MAGIC ##  Ingest Circuit.csv file
 # MAGIC ### 1.Read the file using spark dataframe reader API
@@ -81,7 +85,3 @@ circuits_final_df.write.mode("overwrite").format("delta").saveAsTable(table_name
 
 # MAGIC %sql
 # MAGIC select * from formula1.bronze.circuits;
-
-# COMMAND ----------
-
-
