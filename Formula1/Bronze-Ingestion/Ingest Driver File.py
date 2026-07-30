@@ -78,4 +78,4 @@ drivers_final_df.write.mode("overwrite").format("delta").option("overwriteSchema
 
 # COMMAND ----------
 
-display(spark.table(table_name))
+

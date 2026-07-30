@@ -49,7 +49,7 @@ races_df = (spark.read
 
 # COMMAND ----------
 
-display(races_df)
+
 
 # COMMAND ----------
 
@@ -81,7 +81,3 @@ races_final_df = add_ingestion_metadata(races_df)
 # MAGIC %sql
 # MAGIC select * 
 # MAGIC from formula1.bronze.races;
-
-# COMMAND ----------
-
-

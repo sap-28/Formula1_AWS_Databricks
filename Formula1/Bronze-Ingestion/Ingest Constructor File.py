@@ -47,7 +47,7 @@ constructors_df = (
 
 # COMMAND ----------
 
-display(constructors_df)
+
 
 # COMMAND ----------
 

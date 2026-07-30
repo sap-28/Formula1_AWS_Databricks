@@ -69,8 +69,7 @@ circuits_final_df = add_ingestion_metadata(circuits_df)
 
 # COMMAND ----------
 
-# Verify the result
-display(circuits_final_df)
+
 
 # COMMAND ----------
 
