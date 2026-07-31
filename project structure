@@ -1,6 +1,6 @@
-Raw F1 CSVs 
+Raw F1 CSVs ,Json
         ↓
-   [S3 Loader] → Bronze Layer (raw, partitioned by year)
+   [S3 Loader] → Bronze Layer (raw)
         ↓
 [Databricks PySpark ] → Schema enforcement + cleaning
         ↓
@@ -10,6 +10,6 @@ Raw F1 CSVs
         ↓
    Gold Layer (business-ready Delta tables)
         ↓
-[AWS Glue Job] → orchestrates + schedules the above
+[Lakeflow job] → orchestrates + schedules the above
         ↓
    Tableau → connects to Gold layer for dashboards
